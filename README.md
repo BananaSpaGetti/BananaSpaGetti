@@ -29,7 +29,7 @@
 
 ## On Kaggle
 
-- **RSNA Knee Abnormality Detection** (team Knee_Okay): private 0.942, rank 917 / 6,425 ·
+- **RSNA Knee Abnormality Detection** (team Knee_Okay): private 0.942, top 15% ·
   [write-up: 68 submissions, public vs private](https://www.kaggle.com/code/patimakornsrinamen/rsna-knee-68-submissions-public-vs-private)
 - Datasets: [Thailand Domestic Tourism by Province 2019-2026](https://www.kaggle.com/datasets/patimakornsrinamen/thailand-domestic-tourism-by-province-2019-2026) ·
   [Thailand Road Accidents 2019-2026](https://www.kaggle.com/datasets/patimakornsrinamen/thailand-road-accidents-2019-2026)
