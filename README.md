@@ -50,18 +50,3 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="./profile/stats.svg" alt="GitHub stats">
-  <img height="165" src="./profile/top-langs.svg" alt="Top languages">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=BananaSpaGetti&hide_border=true&theme=transparent" alt="Contribution streak">
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BananaSpaGetti/BananaSpaGetti/output/github-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/BananaSpaGetti/BananaSpaGetti/output/github-snake.svg">
-</picture>
