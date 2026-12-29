@@ -19,6 +19,7 @@
 
 | Project | What it is |
 |---|---|
+| [duckyprobe](https://github.com/BananaSpaGetti/duckyprobe) | AI security tester for your own website, run on your own PC. A modified version of ARTEX v0.7.2 (AGPL-3.0). |
 | [rsna-knee-mri](https://github.com/BananaSpaGetti/rsna-knee-mri) | Kaggle RSNA Knee Abnormality Detection: DICOM pixel cache, LLM report labels, 2.5D CoAtNet / ConvNeXt models. Best late entry 0.946 private AUC. |
 | [claude-skills](https://github.com/BananaSpaGetti/claude-skills) | Small Claude Code plugins: plan-then-execute through subagents, an advisor council, an output style. |
 | [memscope](https://github.com/BananaSpaGetti/memscope) | Memory scanner for 64-bit Windows processes: scan, narrow, pointer-scan. One file, pure Python. |
@@ -33,6 +34,60 @@
 - Notebooks: [Name That LLM (CPU)](https://www.kaggle.com/code/patimakornsrinamen/name-that-llm-the-prompt-hides-the-author-cpu) ·
   [S6E10 one CatBoost, every column categorical](https://www.kaggle.com/code/patimakornsrinamen/s6e10-one-catboost-every-column-categorical) ·
   [Thai tourism recovery and forecast](https://www.kaggle.com/code/patimakornsrinamen/thailand-tourism-by-province-recovery-and-forecast)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/road-accidents-results-dark.png">
+  <img alt="168,300 road accidents kept from eight yearly files, and the blank or duplicate rows dropped" src="images/road-accidents-results-light.png">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/road-accidents-workflow-dark.png">
+  <img alt="Eight yearly files, drop blank or duplicate rows, fix the dates, check them, one clean table on Kaggle" src="images/road-accidents-workflow-light.png">
+</picture>
+
+## Projects with private code
+
+**Trading strategy backtester** (Python). My first version overstated profit because it missed some stop losses. After the fix I tested 360 settings on two years of gold prices, and none gave reliable evidence of beating simply holding gold. Paper trading only.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/backtester-results-dark.png">
+  <img alt="Results of all 360 settings: most lost money and only 2 did better than holding gold" src="images/backtester-results-light.png">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/backtester-workflow-dark.png">
+  <img alt="How each trade and each test runs" src="images/backtester-workflow-light.png">
+</picture>
+
+<details>
+<summary>Code and checks</summary>
+
+![The main loop of the backtest engine](images/backtester-code.png)
+
+![Output of the check script: 17 of 17 checks passed](images/backtester-program.png)
+
+</details>
+
+**Live streaming toolkit** (Python, OBS). On-screen chat, donation alerts read aloud in Thai, and a scene switcher that follows the window I'm using.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/streaming-architecture-dark.png">
+  <img alt="Chat, donations, the window in use and my voice go through a Python bridge to what viewers see" src="images/streaming-architecture-light.png">
+</picture>
+
+![On-screen chat and a donation alert with sample messages](images/streaming-program.png)
+
+<details>
+<summary>Workflow and code</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/streaming-workflow-dark.png">
+  <img alt="What happens when someone donates and when I switch windows" src="images/streaming-workflow-light.png">
+</picture>
+
+![The code that decides which scene viewers see](images/streaming-code.png)
+
+</details>
 
 ## Tech
 
