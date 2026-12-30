@@ -1,52 +1,25 @@
 <h1 align="center">Hi, I'm Gett 👋</h1>
-<p align="center">
-  Computer Engineering student from Thailand · machine learning on Kaggle · small, useful Python tools
-</p>
 
 <p align="center">
   <a href="https://www.kaggle.com/patimakornsrinamen"><img src="https://img.shields.io/badge/Kaggle-patimakornsrinamen-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
   <a href="https://www.linkedin.com/in/patimakorn-srinam-en-31907042b"><img src="https://img.shields.io/badge/LinkedIn-Patimakorn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-## About me
+Computer Engineering student in Thailand. C++ is my strongest language, since high school.
+I also build machine learning models and small tools in Python.
 
--  Studying Computer Engineering in Thailand
--  Building machine learning projects: computer vision, tabular models and LLM tools
--  Publishing cleaned Thai public datasets and notebooks on Kaggle
--  Learning: deep learning, databases (SQL / NoSQL), UX/UI
+## Free to use
 
-## Featured projects
+- **[memscope](https://github.com/BananaSpaGetti/memscope)**: find a value inside a running Windows program
+- **[sas4-save-editor](https://github.com/BananaSpaGetti/sas4-save-editor)**: edit your SAS: Zombie Assault 4 save file
+- **[claude-skills](https://github.com/BananaSpaGetti/claude-skills)**: plugins to install in Claude Code
+- **[duckyprobe](https://github.com/BananaSpaGetti/duckyprobe)**: test your own website for security holes (modified ARTEX, needs an AI key)
+- **[artex-kit](https://github.com/BananaSpaGetti/artex-kit)**: set up the original ARTEX tester on Windows (needs an AI key)
+- **Thai open data**: [tourism by province](https://www.kaggle.com/datasets/patimakornsrinamen/thailand-domestic-tourism-by-province-2019-2026) and [road accidents](https://www.kaggle.com/datasets/patimakornsrinamen/thailand-road-accidents-2019-2026), cleaned, 2019 to 2026
 
-| Project | What it is |
-|---|---|
-| [duckyprobe](https://github.com/BananaSpaGetti/duckyprobe) | AI security tester for your own website, run on your own PC. A modified version of ARTEX v0.7.2 (AGPL-3.0). |
-| [rsna-knee-mri](https://github.com/BananaSpaGetti/rsna-knee-mri) | Kaggle RSNA Knee Abnormality Detection: DICOM pixel cache, LLM report labels, 2.5D CoAtNet / ConvNeXt models. Best late entry 0.946 private AUC. |
-| [claude-skills](https://github.com/BananaSpaGetti/claude-skills) | Small Claude Code plugins: plan-then-execute through subagents, an advisor council, an output style. |
-| [memscope](https://github.com/BananaSpaGetti/memscope) | Memory scanner for 64-bit Windows processes: scan, narrow, pointer-scan. One file, pure Python. |
-| [sas4-save-editor](https://github.com/BananaSpaGetti/sas4-save-editor) | Read, edit and re-checksum SAS: Zombie Assault 4 save files. CLI and Tk GUI. |
-| [trading-backtester](projects/trading-backtester.md) | Tests gold trading rules after costs. 360 settings on two years of prices, and none reliably beat holding gold. Paper trading only. Private code. |
-| [streaming-toolkit](projects/streaming-toolkit.md) | On-screen chat, donation alerts read aloud in Thai, and an OBS scene switcher. Private code. |
+## To read and learn from
 
-## On Kaggle
+- **[aihack-thailand-2026](https://github.com/BananaSpaGetti/aihack-thailand-2026)**: how we came 4th of 30 finalist teams at predicting loan defaults
+- **[rsna-knee-mri](https://github.com/BananaSpaGetti/rsna-knee-mri)**: finding knee problems in MRI scans, for a Kaggle competition
 
-- **RSNA Knee Abnormality Detection** (team Knee_Okay): private 0.942, top 15% ·
-  [write-up: 68 submissions, public vs private](https://www.kaggle.com/code/patimakornsrinamen/rsna-knee-68-submissions-public-vs-private)
-- Datasets: [Thailand Domestic Tourism by Province 2019-2026](https://www.kaggle.com/datasets/patimakornsrinamen/thailand-domestic-tourism-by-province-2019-2026) ·
-  [Thailand Road Accidents 2019-2026](https://www.kaggle.com/datasets/patimakornsrinamen/thailand-road-accidents-2019-2026)
-  ([how I cleaned it](projects/road-accidents.md))
-- Notebooks: [Name That LLM (CPU)](https://www.kaggle.com/code/patimakornsrinamen/name-that-llm-the-prompt-hides-the-author-cpu) ·
-  [S6E10 one CatBoost, every column categorical](https://www.kaggle.com/code/patimakornsrinamen/s6e10-one-catboost-every-column-categorical) ·
-  [Thai tourism recovery and forecast](https://www.kaggle.com/code/patimakornsrinamen/thailand-tourism-by-province-recovery-and-forecast)
-
-## Tech
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+**Tech:** C++, Python, C, Go, SQL, PyTorch, pandas, scikit-learn, Git
